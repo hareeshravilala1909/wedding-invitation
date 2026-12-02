@@ -201,6 +201,40 @@
     .family-names { margin: 18px 0 0; color: var(--wine); font-family: var(--serif); font-size: 1.2rem; line-height: 1.8; }
     .parents { margin: 8px 0 0; color: var(--muted); font-size: .83rem; line-height: 1.8; }
     .family-address { margin: 10px 0 0; color: var(--muted); font-size: .78rem; line-height: 1.7; }
+    .couple-roles {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      max-width: 720px;
+      margin: 28px auto 0;
+      border-top: 1px solid var(--gold-light);
+      border-bottom: 1px solid var(--gold-light);
+    }
+    .couple-role {
+      padding: 18px 16px;
+      border-right: 1px solid rgba(180,139,75,.25);
+    }
+    .couple-role:last-child { border-right: 0; }
+    .couple-role h3 {
+      margin: 0 0 7px;
+      color: var(--gold);
+      font-size: .68rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .couple-role p {
+      margin: 0;
+      color: var(--wine);
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+    .couple-role .role-parent {
+      display: block;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: .76rem;
+      line-height: 1.7;
+    }
     .typing { display: inline-block; overflow: hidden; white-space: nowrap; animation: typing 1.5s steps(24, end) both; }
     .typing.delay { animation-delay: .65s; }
     @keyframes typing { from { max-width: 0; } to { max-width: 100%; } }
@@ -357,6 +391,9 @@
       .highlight-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px; text-align: left; }
       .highlight-item .detail-value { margin-top: 0; }
       .family-list { grid-template-columns: 1fr; gap: 14px; }
+      .couple-roles { grid-template-columns: 1fr; max-width: 320px; }
+      .couple-role { border-right: 0; border-bottom: 1px solid rgba(180,139,75,.25); }
+      .couple-role:last-child { border-bottom: 0; }
       .section { padding-right: 18px; padding-left: 18px; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -406,6 +443,21 @@
                 <div class="ornament" aria-hidden="true"><span>❀</span></div>
                 <p class="eyebrow">Together with their families</p>
                 <h2 class="couple-names"><span class="typing">Hareesh</span><span class="amp">&amp;</span><span class="typing delay">Pavani</span></h2>
+                <div class="couple-roles">
+                  <div class="couple-role">
+                    <h3>Groom</h3>
+                    <p>Mr. Hareesh
+                      <span class="role-parent">Son of Mr. Ravilala Chinna Raghavulu<br>and Mrs. Maheshwari</span>
+                    </p>
+                  </div>
+                  <div class="couple-role">
+                    <h3>Bride</h3>
+                    <p>Ms. Pavani
+                      <span class="role-parent">Daughter of Mr. Nandam Srinivasa Rao<br>and Mrs. Venkata Padmavathi</span>
+                    </p>
+                  </div>
+                </div>
+                <p class="family-address">Pedda Gonnuru Village,<br>Mudinepalli Mandal, Eluru District.</p>
               </div>
             </div>
           </section>
@@ -540,6 +592,7 @@
               "UID:hareesh-pavani-wedding-20261210@ravilala",
               "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""),
               "DTSTART;TZID=Asia/Kolkata:20261210T193700",
+              "DTEND;TZID=Asia/Kolkata:20261210T223700",
               "SUMMARY:Auspicious Wedding Muhurtham - Hareesh & Pavani",
               "LOCATION:At our residence, Surayyabanjar Village",
               "DESCRIPTION:Wedding of Mr. Hareesh and Ms. Pavani.\\nMuhurtham: Thursday, 10 December 2026 at 7:37 PM.\\nDinner will be served at 7:00 PM at our residence, Surayyabanjar Village.\\n" + MAP_URL,
